@@ -2,13 +2,13 @@ The Forging table is an Infernalis workstation required to craft weapons, tools,
 Can be obtained by dropping an iron ingot to a smithing table
 <details>
 <summary>Weapon Crafting Recipes</summary>
-hallo
+## test1
 </details>
 <details>
 <summary>Tool Crafting Recipes</summary>
-hallo
+# test2
 </details>
 <details>
 <summary>Armor Crafting Recipes</summary>
-hallo
+### tewst3
 </details>
