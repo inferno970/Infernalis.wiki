@@ -1,8 +1,8 @@
-Material are items that are used in Infernalis crafting (Forging table, and Hellforge
+Material are items that are used in Infernalis crafting (Forging table and Hellforge)
 
 # Ingots
 ## Copper Ingot / Copper Nugget
-<img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/ab8e2d6d-43cd-4060-bde1-5686b2e738b5" />
+<img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/cc3af173-39af-43a9-8a5a-ab62a24ec450" />
 
 
 ## Iron Ingot / Iron Nugget
@@ -10,7 +10,7 @@ Material are items that are used in Infernalis crafting (Forging table, and Hell
 
 
 ## Gold Ingot / Gold Nugget
-<img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/018d99bc-d820-44eb-aaa5-49ab34cc75ed" />
+<img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
 
 
 ## Steel Ingot / Steel Nugget
