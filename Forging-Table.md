@@ -1,1 +1,1 @@
-whayt
+The Forging table is an Infernalis workstation required to craft weapons, tools, and armor
