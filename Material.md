@@ -22,3 +22,4 @@ Material are items that are used in Infernalis crafting (Forging table, and Hell
 ## Diamond / Diamond Shard
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/f884dfe9-6b3d-434e-867a-77afb23c3385" />
 
+# Essences
