@@ -3,6 +3,7 @@ Can be obtained by dropping an iron ingot to a smithing table
 
 # Weapons:
 ## Sword
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/360136b5-d986-4a2b-b3c7-0eae6948ebcc" />
 ## Axe
 # Tools:
 ## Pickaxe
