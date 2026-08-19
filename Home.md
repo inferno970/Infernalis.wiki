@@ -1,4 +1,4 @@
-## INFERNALIS
+### INFERNALIS
 
 Infernalis is a datapack dedicated to expanding the vanilla experience. If you like the vanilla experience but don't want it to feel like a different game, this datapack is for you
 
