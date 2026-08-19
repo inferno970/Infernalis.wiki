@@ -1,1 +1,3 @@
-Material are items that are used in crafting
+Material are items that are used in Infernalis crafting (Forging table, and Hellforge
+
+# Ingots
