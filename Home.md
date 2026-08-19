@@ -1,5 +1,5 @@
 # INFERNALIS
-
+![Infernalis](https://cdn.modrinth.com/data/cached_images/b230c28a891b8c24c061ed940c1f4b036da34df8.png)  
 Infernalis is a datapack dedicated to expanding the vanilla experience. If you like the vanilla experience but don't want it to feel like a different game, this datapack is for you
 
 ## Major Features
