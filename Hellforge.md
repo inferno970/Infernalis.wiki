@@ -4,6 +4,7 @@ Can be obtained by dropping a netherite scrap to a blast furnace
 <summary>Ingot Crafting Recipes</summary>
 hallo
 </details>
+<details>
 <summary>Nugget/Shard/Fragment Crafting Recipes</summary>
 hallo
 </details>
