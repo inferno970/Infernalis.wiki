@@ -39,6 +39,8 @@ Material:
 # Gemstones
 ## Diamond / Diamond Shard
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/f884dfe9-6b3d-434e-867a-77afb23c3385" />
+
+
 Usage:  
 Weapons:  
 [Diamond Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
