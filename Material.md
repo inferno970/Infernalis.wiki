@@ -61,7 +61,7 @@ Tools:
 Armor:  
 [Diamond Helmet](https://github.com/inferno970/Infernalis/wiki/Forging-Table#helmet)  
 [Diamond Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
-[Diamond Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings) 
+[Diamond Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings)  
 [Diamond Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
 
 # Essences
