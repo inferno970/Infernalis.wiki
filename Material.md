@@ -23,8 +23,8 @@ Armor:
 [Iron Helmet](https://github.com/inferno970/Infernalis/wiki/Forging-Table#helmet)  
 [Iron Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
 [Iron Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings) 
-[Iron Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots) 
-Material:
+[Iron Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
+Material:  
 [Steel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
 
 ## Gold Ingot / Gold Nugget
