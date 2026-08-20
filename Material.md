@@ -12,15 +12,20 @@ Usage:
 
 
 Usage:  
+Weapons:  
 [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 [Iron Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)  
+Tools:  
 [Iron Pickaxe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#pickaxe)  
 [Iron Shovel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#shovel)  
 [Iron Hoe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hoe)  
+Armor:
 [Iron Helmet](https://github.com/inferno970/Infernalis/wiki/Forging-Table#helmet)  
 [Iron Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
 [Iron Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings) 
 [Iron Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots) 
+Material:
+[Steel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
 
 ## Gold Ingot / Gold Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
