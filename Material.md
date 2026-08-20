@@ -31,10 +31,14 @@ Material:
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
 
 
+Usage:
+
 ## Steel Ingot / Steel Nugget
 ## Netherite Ingot / Netherite Scrap
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/8851143c-0fad-4677-a86b-3936f4e1a909" />
 
+
+Usage:
 
 # Gemstones
 ## Diamond / Diamond Shard
