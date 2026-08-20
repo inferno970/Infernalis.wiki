@@ -12,3 +12,4 @@ How to craft:
 
 
 # Ingot Breaking
+Ingot Breaking is an essential feature where you can convert ingots to their nugget/shard/fragment form or decraft some ingot
