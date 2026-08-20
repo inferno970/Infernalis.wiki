@@ -39,5 +39,18 @@ Material:
 # Gemstones
 ## Diamond / Diamond Shard
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/f884dfe9-6b3d-434e-867a-77afb23c3385" />
+Usage:  
+Weapons:  
+[Diamond Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Diamond Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)  
+Tools:  
+[Diamond Pickaxe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#pickaxe)  
+[Diamond Shovel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#shovel)  
+[Diamond Hoe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hoe)  
+Armor:
+[Diamond Helmet](https://github.com/inferno970/Infernalis/wiki/Forging-Table#helmet)  
+[Diamond Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
+[Diamond Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings) 
+[Diamond Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
 
 # Essences
