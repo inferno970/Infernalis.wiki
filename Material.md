@@ -19,10 +19,10 @@ Tools:
 [Iron Pickaxe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#pickaxe)  
 [Iron Shovel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#shovel)  
 [Iron Hoe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hoe)  
-Armor:
+Armor:  
 [Iron Helmet](https://github.com/inferno970/Infernalis/wiki/Forging-Table#helmet)  
 [Iron Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
-[Iron Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings) 
+[Iron Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings)  
 [Iron Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
 Material:  
 [Steel](https://github.com/inferno970/Infernalis/wiki/Material#steel-ingot--steel-nugget)
