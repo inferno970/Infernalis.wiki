@@ -11,7 +11,7 @@ Usage:
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/62a7e303-c7a1-429c-a426-a0328cda1a3d" />
 
 
-Usage:
+Usage:  
 [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
