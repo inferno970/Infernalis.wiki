@@ -2,12 +2,24 @@ Material are items that are used in Infernalis crafting (Forging table and Hellf
 
 # Ingots
 ## Copper Ingot / Copper Nugget
-<img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/cc3af173-39af-43a9-8a5a-ab62a24ec450" />
+<img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/cc3af173-39af-43a9-8a5a-ab62a24ec450" />  
 
+
+Usage:  
 
 ## Iron Ingot / Iron Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/62a7e303-c7a1-429c-a426-a0328cda1a3d" />
 
+
+Usage:
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
 
 ## Gold Ingot / Gold Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
