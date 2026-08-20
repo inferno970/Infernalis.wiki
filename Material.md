@@ -49,7 +49,7 @@ Tools:
 [Diamond Pickaxe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#pickaxe)  
 [Diamond Shovel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#shovel)  
 [Diamond Hoe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hoe)  
-Armor:
+Armor:  
 [Diamond Helmet](https://github.com/inferno970/Infernalis/wiki/Forging-Table#helmet)  
 [Diamond Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
 [Diamond Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings) 
