@@ -12,14 +12,14 @@ Usage:
 
 
 Usage:
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
-[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
+[Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 
 ## Gold Ingot / Gold Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
