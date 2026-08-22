@@ -10,6 +10,12 @@ How to craft:
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/a143309f-4ca2-4626-b3b4-dd517a955169" />
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/d4a9bf64-59f8-4cfa-b0e9-57fc72faf9cd" />
 
+## Netherite Ingot  
+<img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/dd548353-b6ea-4793-9a2f-27caac52ce36" />
+
+
+How to craft:  
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/f99cb556-e1af-459b-8d68-a968cd3c3f79" />
 
 # Ingot Breaking
 Ingot Breaking is an essential feature where you can convert ingots to their nugget/shard/fragment form or decraft some ingot
