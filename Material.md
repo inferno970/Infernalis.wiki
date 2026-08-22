@@ -65,3 +65,19 @@ Armor:
 [Diamond Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
 
 # Essences
+## Essence of Gaia  
+<img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/85bb536d-32f1-4498-bd1c-20db83a94954" />  
+
+
+Obtained by killing zombies, zombie villagers, husks, drowned, skeletons, strays, bogged, creepers, guardians, elder guardians, spiders, and cave spiders ONLY when the dragon is defeated
+
+## Essence of Inferno  
+<img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/3fe3a5dd-0c72-49d6-9e93-4ebde6f632fb" />
+
+
+Obtained by killing blazes, wither skeletons, piglins, zombified piglins, hoglins, zombified hoglins, and magma cubes ONLY when the dragon is defeated
+## Essence of Null
+<img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/ed77f7a1-7003-497f-841a-04f411eb64ba" />
+
+
+Obtained by killing endermen and shulkers ONLY when the dragon is defeated
