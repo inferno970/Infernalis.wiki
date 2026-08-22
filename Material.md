@@ -25,7 +25,7 @@ Armor:
 [Iron Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings)  
 [Iron Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
 Material:  
-[Steel](https://github.com/inferno970/Infernalis/wiki/Material#steel-ingot--steel-nugget)
+[Steel](https://github.com/inferno970/Infernalis/wiki/Hellforge#steel)
 
 ## Gold Ingot / Gold Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
@@ -80,7 +80,9 @@ USAGE:
 Obtained by killing blazes, wither skeletons, piglins, zombified piglins, hoglins, zombified hoglins, and magma cubes ONLY when the dragon is defeated
 
 
-USAGE:
+USAGE:  
+Material:  
+[Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
 ## Essence of Null
 <img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/ed77f7a1-7003-497f-841a-04f411eb64ba" />
 
