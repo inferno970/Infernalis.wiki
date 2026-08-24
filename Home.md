@@ -19,7 +19,8 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 ### Tools Rework
 All tools now have their durability removed
 ### Mob Drops Rework
-All hostile mobs are now guaranteed to drop their original drops, except for wither skeletons where wither skeleton skulls have a drop rate of 50%  
+All hostile mobs are now guaranteed to drop their original drops, this does not include hard coded drops like chance of a drowned dropping a trident, etc.  
+Wither skeleton skulls is the only exception, having a drop rate of 50%  
 Due to this change, Looting enchantment is removed
 ### Enchantment Tweaks
 Removed Sharpness and its variants and Protection and it variants for more unique enchants
