@@ -29,7 +29,7 @@ All hostile mobs are now guaranteed to drop their drops, this does not include h
 **EXCEPTIONS TO THIS CHANGE:**  
 Wither skeleton skulls - 50% chance  
 Zombies entire loot table - Rotten Flesh 100% chance, Carrot/Potato/Baked Potato/Red Mushroom 50% chance to drop individually, Iron Ingot 25% Chance  
-Totem of Undying - 50% Chance
+Totem of Undying - 50% Chance  
 Guardian Food Drops - 25% chance each
 
 Due to this change, Looting enchantment is removed  
