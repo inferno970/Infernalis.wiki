@@ -4,7 +4,6 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 
 ## Major Features
 - New Weapons
-- Removed Durability
 - New Tools
 - New Progression
 - New Bosses (SOON)
@@ -12,10 +11,16 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 - New Biomes (SOON)
 - New Structures  (SOON)
 - New Redstone Components (SOON)
-- Several Quality of Life Changes (SOON)
 - Removed Herobrine
+## Vanilla Changes and Quality of Life
+### Crafting Tweaks
+### Tools Rework
+All tools now have their durability removed
+### Mob Drops Rework
+All hostile mobs are now guaranteed to drop their original drops, except for wither skeletons where wither skeleton skulls have a drop rate of 50%  
+Due to this change, Looting enchantment is removed
+### Enchantments Rework
 
-</details>
 
 # Credits:  
 Inferno970 - Owner, Datapack Dev, Resourcepack Dev (Sprites & Models)  
