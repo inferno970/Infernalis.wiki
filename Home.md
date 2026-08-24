@@ -23,7 +23,12 @@ Horse armor and Nautilus armor now craftable in forging table
 
 
 ### Tools Rework
+<details>
+<summary>Tools Rework</summary>
 All tools now have their durability removed
+</details>
+
+
 ### Mob Drops Rework
 <details>
 <summary>Mob Drops Rework</summary>
