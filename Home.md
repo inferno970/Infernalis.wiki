@@ -16,6 +16,12 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 
 ## Vanilla Changes and Quality of Life
 ### Crafting Tweaks
+<details>
+<summary>Crafting Tweaks</summary>
+Horse armor and Nautilus armor now craftable (in forging table)
+</details>
+
+
 ### Tools Rework
 All tools now have their durability removed
 ### Mob Drops Rework
