@@ -28,7 +28,7 @@ All hostile mobs are now guaranteed to drop their drops, this does not include h
 
 **EXCEPTIONS TO THIS CHANGE:**  
 Wither skeleton skulls - 50% chance  
-Zombies entire loot table - Rotten Flesh 100% chance, Carrot/Potato/Baked Potato/Red Mushroom 50% chance to drop individually, Iron Ingot 25% Chance  
+Zombie/Husk/Drowned - Carrot/Potato/Red Mushroom 15% chance, Iron Ingot 10% Chance  
 Totem of Undying - 50% Chance  
 Guardian Food Drops - 25% chance each
 
@@ -45,8 +45,8 @@ Skeleton - 5 Bones and 5 Arrows per kill
 
 
 **NEW MOB VANILLA DROPS**  
-Husks - Drops 1 Sand, 100% chance  
-Drowned - Drops 1 Prismarine Shard, 100% chance  
+Husks - Drops 1 Sand, 50% chance  
+Drowned - Drops 1 Prismarine Shard, 50% chance  
 Guardian - Drops 1 Sponge, 25% chance  
 </details>
 
