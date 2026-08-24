@@ -37,6 +37,7 @@ Creeper - 5 Gunpowder per kill
 Guardian - 5 Prismarine Shards, 5 Prismarine Crystals, 1 of each food it drops per kill
 Illager - 5 Emeralds per kill
 Evoker - 5 Emeralds per kill
+Spider/Cave Spider - 6 Spider eyes and 5 String per kill
 
 
 **NEW MOB DROPS**
