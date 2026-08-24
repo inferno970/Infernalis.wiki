@@ -21,7 +21,8 @@ All tools now have their durability removed
 ### Mob Drops Rework
 All hostile mobs are now guaranteed to drop their original drops, except for wither skeletons where wither skeleton skulls have a drop rate of 50%  
 Due to this change, Looting enchantment is removed
-### Enchantments Rework
+### Enchantment Tweaks
+Removed Sharpness and its variants and Protection and it variants for more unique enchants
 
 
 # Credits:  
