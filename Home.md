@@ -40,11 +40,10 @@ Evoker - 5 Emeralds per kill
 Spider/Cave Spider - 6 Spider eyes and 5 String per kill
 
 
-**NEW MOB DROPS**  
-Elder Guardian/Wither/Ender Dragon - Drops a treasure bag on kill for all players nearby, 100% chance
-Husks - Drops 1 Sand, 100% chance
-Drowned - Drops 1 Prismarine Shard, 100% chance
-Guardian - Drops 1 Sponge, 25% chance
+**NEW MOB VANILLA DROPS**  
+Husks - Drops 1 Sand, 100% chance  
+Drowned - Drops 1 Prismarine Shard, 100% chance  
+Guardian - Drops 1 Sponge, 25% chance  
 </details>
 
 
