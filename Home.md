@@ -15,10 +15,18 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 
 
 ## Vanilla Changes and Quality of Life
+### PVP Tweaks
+<details>
+<summary>PVP Tweaks</summary>
+Swords now have blocks again, but is worse than using a shield  
+Removed arrow random crits
+</details>
+
+
 ### Crafting Tweaks
 <details>
 <summary>Crafting Tweaks</summary>
-Horse armor and Nautilus armor now craftable in forging table
+Horse armor and Nautilus armor now craftable (in forging table)
 </details>
 
 
