@@ -18,7 +18,7 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 ### Crafting Tweaks
 <details>
 <summary>Crafting Tweaks</summary>
-Horse armor and Nautilus armor now craftable (in forging table)
+Horse armor and Nautilus armor now craftable (in (forging table)[https://github.com/inferno970/Infernalis/wiki/Forging-Table])
 </details>
 
 
