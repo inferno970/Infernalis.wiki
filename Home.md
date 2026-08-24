@@ -12,6 +12,8 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 - New Structures  (SOON)
 - New Redstone Components (SOON)
 - Removed Herobrine
+
+
 ## Vanilla Changes and Quality of Life
 ### Crafting Tweaks
 ### Tools Rework
