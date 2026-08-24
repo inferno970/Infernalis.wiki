@@ -7,11 +7,14 @@ Material are items that are used in Infernalis crafting (Forging table and Hellf
 
 USAGE:  
 
+
 ## Iron Ingot / Iron Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/62a7e303-c7a1-429c-a426-a0328cda1a3d" />
 
 
 USAGE:   
+
+
 Weapons:   
 * [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)   
 * [Iron Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)   
@@ -68,6 +71,8 @@ Material:
 
 
 Usage:  
+
+
 Weapons:  
 * [Diamond Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 * [Diamond Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)  
@@ -95,6 +100,8 @@ Obtained by killing zombies, zombie villagers, husks, drowned, skeletons, strays
 
 
 USAGE:
+
+
 ## Essence of Inferno  
 <img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/3fe3a5dd-0c72-49d6-9e93-4ebde6f632fb" />
 
@@ -103,6 +110,8 @@ Obtained by killing blazes, wither skeletons, piglins, zombified piglins, hoglin
 
 
 USAGE:  
+
+
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
 ## Essence of Null
