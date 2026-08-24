@@ -28,8 +28,9 @@ All hostile mobs are now guaranteed to drop their drops, this does not include h
 
 **EXCEPTIONS TO THIS CHANGE:**  
 Wither skeleton skulls - 50% chance  
-Zombie/Husk/Drowned - Carrot/Potato/Red Mushroom 15% chance, Iron Ingot 10% Chance  
-Totem of Undying - 50% Chance  
+Zombie/Husk - Carrot/Potato/Red Mushroom 15% chance, Iron Ingot 10% Chance  
+Drowned - Copper Ingot 20% chance
+Totem of Undying - 50% chance  
 Guardian Food Drops - 25% chance each
 
 Due to this change, Looting enchantment is removed  
