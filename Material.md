@@ -38,6 +38,9 @@ Material:
 
 
 USAGE:
+Material:  
+* [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
+
 
 ## Steel Ingot / Steel Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/8ca5ca12-eba3-45e1-addb-b684552acc72" />
