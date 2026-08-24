@@ -56,6 +56,12 @@ USAGE:
 
 USAGE:
 
+
+Material:  
+* [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
+
+
+
 # Gemstones
 ## Diamond / Diamond Shard
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/f884dfe9-6b3d-434e-867a-77afb23c3385" />
@@ -107,3 +113,6 @@ Obtained by killing endermen and shulkers ONLY when the dragon is defeated
 
 
 USAGE:
+
+
+# Misc
