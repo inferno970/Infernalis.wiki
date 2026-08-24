@@ -75,6 +75,7 @@ Armor:
 * [Diamond Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
 
 # Essences
+ALL ESSENCES HAVE A DROP RATE OF 34% TO THEIR RESPECTIVE MOBS
 ## Essence of Gaia  
 <img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/85bb536d-32f1-4498-bd1c-20db83a94954" />  
 
