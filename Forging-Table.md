@@ -22,7 +22,7 @@ Can be obtained by dropping an iron ingot to a smithing table
 
 
 ## Hoe
-<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/a9e1f111-1754-4eb1-84b7-d6c22d721833" />
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/656ff269-d862-4e22-ad85-85e727d68de8" />
 
 
 # Armor:
