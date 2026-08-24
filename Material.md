@@ -5,14 +5,17 @@ Material are items that are used in Infernalis crafting (Forging table and Hellf
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/cc3af173-39af-43a9-8a5a-ab62a24ec450" />  
 
 
-USAGE:  
+<details>
+<summary>USAGE</summary>
+</details>
 
 
 ## Iron Ingot / Iron Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/62a7e303-c7a1-429c-a426-a0328cda1a3d" />
 
 
-USAGE:   
+<details>
+<summary>USAGE</summary>
 
 
 Weapons:   
@@ -35,34 +38,40 @@ Armor:
 
 Material:  
 * [Steel](https://github.com/inferno970/Infernalis/wiki/Hellforge#steel)
+</details>
+
 
 ## Gold Ingot / Gold Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/9594c41d-23b0-41f0-be20-a5c8c3832125" />
 
 
-USAGE:
+<details>
+<summary>USAGE</summary>
 
 
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
-
+</details>
 
 ## Steel Ingot / Steel Nugget
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/8ca5ca12-eba3-45e1-addb-b684552acc72" />
 
 
-USAGE:
+<details>
+<summary>USAGE</summary>
+</details>
 
 ## Netherite Ingot / Netherite Scrap
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/8851143c-0fad-4677-a86b-3936f4e1a909" />
 
 
-USAGE:
+<details>
+<summary>USAGE</summary>
 
 
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
-
+</details>
 
 
 # Gemstones
@@ -70,7 +79,8 @@ Material:
 <img width="205" height="98" alt="image" src="https://github.com/user-attachments/assets/f884dfe9-6b3d-434e-867a-77afb23c3385" />
 
 
-Usage:  
+<details>
+<summary>USAGE</summary>
 
 
 Weapons:  
@@ -89,6 +99,8 @@ Armor:
 * [Diamond Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
 * [Diamond Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings)  
 * [Diamond Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
+</details>
+
 
 # Essences
 ALL ESSENCES HAVE A DROP RATE OF 34% TO THEIR RESPECTIVE MOBS
@@ -99,7 +111,9 @@ ALL ESSENCES HAVE A DROP RATE OF 34% TO THEIR RESPECTIVE MOBS
 Obtained by killing zombies, zombie villagers, husks, drowned, skeletons, strays, bogged, creepers, guardians, elder guardians, spiders, and cave spiders ONLY when the dragon is defeated  
 
 
-USAGE:
+<details>
+<summary>USAGE</summary>
+</details>
 
 
 ## Essence of Inferno  
@@ -109,11 +123,14 @@ USAGE:
 Obtained by killing blazes, wither skeletons, piglins, zombified piglins, hoglins, zombified hoglins, and magma cubes ONLY when the dragon is defeated
 
 
-USAGE:  
+<details>
+<summary>USAGE</summary>
 
 
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
+</details>
+
 ## Essence of Null
 <img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/ed77f7a1-7003-497f-841a-04f411eb64ba" />
 
@@ -121,7 +138,9 @@ Material:
 Obtained by killing endermen and shulkers ONLY when the dragon is defeated
 
 
-USAGE:
+<details>
+<summary>USAGE</summary>
+</details>
 
 
 # Misc
