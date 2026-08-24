@@ -24,6 +24,8 @@ All tools now have their durability removed
 
 
 All hostile mobs are now guaranteed to drop their drops, this does not include hard coded drops like chance of a drowned dropping a trident, etc.  
+
+
 **EXCEPTIONS TO THIS CHANGE:**  
 Wither skeleton skulls - 50% chance  
 Zombies entire loot table - Rotten Flesh 100% chance, Carrot/Potato/Baked Potato/Red Mushroom 50% chance to drop individually, Iron Ingot 25% Chance  
