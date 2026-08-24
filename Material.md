@@ -38,6 +38,8 @@ Material:
 
 
 USAGE:
+
+
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
 
