@@ -23,6 +23,7 @@ All hostile mobs are now guaranteed to drop their original drops, except for wit
 Due to this change, Looting enchantment is removed
 ### Enchantment Tweaks
 Removed Sharpness and its variants and Protection and it variants for more unique enchants
+Removed Looting for more forgiving loot drops
 
 
 # Credits:  
