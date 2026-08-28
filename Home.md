@@ -65,7 +65,8 @@ Skeleton - 5 Bones and 5 Arrows per kill
 
 
 **NEW MOB DROPS**  
-All hostile mobs have a 34% chance to drop [Essences](https://github.com/inferno970/Infernalis/wiki/Material#essences)  
+All hostile mobs have a 34% chance to drop [Essences](https://github.com/inferno970/Infernalis/wiki/Material#essences) 
+All bosses drop treasure bags for all players nearby   
 Husks - Drops 1 Sand, 50% chance  
 Drowned - Drops 1 Prismarine Shard, 50% chance  
 Guardian - Drops 1 Sponge, 25% chance  
