@@ -10,6 +10,17 @@ Can be obtained by dropping an iron ingot to a smithing table
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/b2c914c0-e2fb-4cc8-a989-7261e48ec9e6" />
 
 
+## Fork
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/6dd0102e-2665-4699-a51a-5dd2ce02bb09" />
+
+
+## Trident
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/2b5006fa-1da1-4653-85e8-7b7b036aad3c" />
+
+
+## Hellfork
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/f2c92638-08c7-4e34-af61-8be9fcb66fae" />
+
 
 # Tools:
 ## Pickaxe
