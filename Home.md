@@ -64,7 +64,8 @@ Spider/Cave Spider - 6 Spider eyes and 5 String per kill
 Skeleton - 5 Bones and 5 Arrows per kill
 
 
-**NEW MOB VANILLA DROPS**  
+**NEW MOB DROPS**  
+All hostile mobs have a 34% chance to drop [Essences](https://github.com/inferno970/Infernalis/wiki/Material#essences)  
 Husks - Drops 1 Sand, 50% chance  
 Drowned - Drops 1 Prismarine Shard, 50% chance  
 Guardian - Drops 1 Sponge, 25% chance  
@@ -72,7 +73,7 @@ Guardian - Drops 1 Sponge, 25% chance
 
 
 ### Enchantment Tweaks
-Removed Sharpness and its variants and Protection and it variants for more unique enchants  
+Removed Sharpness, Bane enchants, Protection enchants, and Power for more unique enchants  
 Removed Looting for more forgiving loot drops
 
 
