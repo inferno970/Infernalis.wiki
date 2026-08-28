@@ -157,4 +157,9 @@ Obtained by killing endermen and shulkers ONLY when the dragon is defeated
 <img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/9fa551f3-39be-49db-a471-71099320e00d" />
 <details>
 <summary>USAGE</summary>
+
+Weapon:  
+* [Trident](https://github.com/inferno970/Infernalis/wiki/Forging-Table#trident)
+
+
 </details>
