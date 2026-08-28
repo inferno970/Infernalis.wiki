@@ -18,12 +18,13 @@ Material are items that are used in Infernalis crafting (Forging table and Hellf
 <summary>USAGE</summary>
 
 
-Weapons:   
+Weapon:   
 * [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)   
 * [Iron Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)   
+* [Fork](https://github.com/inferno970/Infernalis/wiki/Forging-Table#fork)
 
 
-Tools:  
+Tool:  
 * [Iron Pickaxe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#pickaxe)  
 * [Iron Shovel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#shovel)  
 * [Iron Hoe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hoe)  
@@ -68,6 +69,9 @@ Material:
 <details>
 <summary>USAGE</summary>
 
+Weapon:  
+* [Hellfork](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hellfork)
+
 
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
@@ -83,12 +87,13 @@ Material:
 <summary>USAGE</summary>
 
 
-Weapons:  
+Weapon:  
 * [Diamond Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 * [Diamond Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)  
+* [Trident](https://github.com/inferno970/Infernalis/wiki/Forging-Table#trident)
 
 
-Tools:  
+Tool:  
 * [Diamond Pickaxe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#pickaxe)  
 * [Diamond Shovel](https://github.com/inferno970/Infernalis/wiki/Forging-Table#shovel)  
 * [Diamond Hoe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hoe)  
@@ -99,6 +104,10 @@ Armor:
 * [Diamond Chestplate](https://github.com/inferno970/Infernalis/wiki/Forging-Table#chestplate)  
 * [Diamond Leggings](https://github.com/inferno970/Infernalis/wiki/Forging-Table#leggings)  
 * [Diamond Boots](https://github.com/inferno970/Infernalis/wiki/Forging-Table#boots)  
+
+
+Material:  
+* [Heart of the Sea](https://github.com/inferno970/Infernalis/wiki/Hellforge#heart-of-the-sea)
 </details>
 
 
