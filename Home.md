@@ -26,7 +26,8 @@ Removed arrow random crits
 ### Crafting Tweaks
 <details>
 <summary>Crafting Tweaks</summary>
-Horse armor and Nautilus armor now craftable (in forging table)
+Horse armor and Nautilus armor are now craftable (in forging table)  
+Heart of the Sea is now craftable (in hellforge)
 </details>
 
 
