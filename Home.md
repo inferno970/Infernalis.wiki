@@ -3,7 +3,7 @@
 Infernalis is a datapack dedicated to expanding the vanilla experience. If you like the vanilla experience but don't want it to feel like a different game, this datapack is for you
 
 ## Major Features
-- New Weapons
+- New Weapons and Reworked Vanilla Weapons
 - New Tools
 - New Progression
 - New Bosses (SOON)
