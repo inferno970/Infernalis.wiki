@@ -17,5 +17,11 @@ How to craft:
 How to craft:  
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/f99cb556-e1af-459b-8d68-a968cd3c3f79" />
 
+
+# Misc Crafting
+## Heart of the Sea
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/1ba33019-1f9e-43fa-9430-27810b9c6954" />
+
+
 # Ingot Breaking
 Ingot Breaking is an essential feature where you can convert ingots to their nugget/shard/fragment form or decraft some ingot
