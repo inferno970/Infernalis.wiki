@@ -20,12 +20,12 @@ Can be obtained by dropping an iron ingot to a smithing table
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/de06686d-adff-489f-ae89-919eca62c893" />
 
 
-## Fork
-<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/6dd0102e-2665-4699-a51a-5dd2ce02bb09" />
-
-
 ## Dagger
 <img width="312" height="312" alt="image" src="https://github.com/user-attachments/assets/89df01c6-9205-4480-9458-d0326cd4c97c" />
+
+
+## Fork
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/6dd0102e-2665-4699-a51a-5dd2ce02bb09" />
 
 
 ## Trident
