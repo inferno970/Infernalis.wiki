@@ -18,27 +18,39 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 ### PVP Tweaks
 <details>
 <summary>PVP Tweaks</summary>
-Swords now have blocks again, but is worse than using a shield  
-Removed arrow random crits
+
+
+Swords now have blocks again, but is worse than using a shield   
+Durability is removed   
+Removed arrow random crits   
+
+
 </details>
 
 
 ### Crafting Tweaks
 <details>
 <summary>Crafting Tweaks</summary>
+
+
 Horse armor and Nautilus armor are now craftable (in forging table)  
 Heart of the Sea is now craftable (in hellforge)
+
+
 </details>
 
 
-### Tools Rework
+### Loot Tables Rework
 <details>
-<summary>Tools Rework</summary>
-All tools now have their durability removed
+<summary>Block Drop Changes</summary>
+
+
+Ancient Debris now drop Hellstone ingot instead of Netherite Scraps
+
+
 </details>
 
 
-### Mob Drops Rework
 <details>
 <summary>Mob Drops Rework</summary>
 
@@ -66,11 +78,14 @@ Skeleton - 5 Bones and 5 Arrows per kill
 
 
 **NEW MOB DROPS**  
-All hostile mobs have a 34% chance to drop [Essences](https://github.com/inferno970/Infernalis/wiki/Material#essences) 
+All hostile mobs have a 34% chance to drop [Essences](https://github.com/inferno970/Infernalis/wiki/Material#essences)  
 All bosses drop treasure bags for all players nearby   
 Husks - Drops 1 Sand, 50% chance  
 Drowned - Drops 1 Prismarine Shard, 50% chance  
-Guardian - Drops 1 Sponge, 25% chance  
+Guardian - Drops 1 Sponge, 25% chance   
+Piglin Bartering - Removed iron boots and water bottle from drop table, added Hellstone ingot with a weight of 10, and Netherite Scrap with a weight of 10 to the drop table
+
+
 </details>
 
 
