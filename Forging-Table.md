@@ -10,16 +10,26 @@ Can be obtained by dropping an iron ingot to a smithing table
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/b2c914c0-e2fb-4cc8-a989-7261e48ec9e6" />
 
 
+## Scythe  
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/7e8db946-8318-4e60-b670-981d8a06af0c" />
+
+## Yoyo
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/abc34fa3-70d4-4a31-b042-39328be903f3" />
+
+## Rapier
+<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/de06686d-adff-489f-ae89-919eca62c893" />
+
+
 ## Fork
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/6dd0102e-2665-4699-a51a-5dd2ce02bb09" />
 
 
+## Dagger
+<img width="312" height="312" alt="image" src="https://github.com/user-attachments/assets/89df01c6-9205-4480-9458-d0326cd4c97c" />
+
+
 ## Trident
 <img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/2b5006fa-1da1-4653-85e8-7b7b036aad3c" />
-
-
-## Hellfork
-<img width="311" height="311" alt="image" src="https://github.com/user-attachments/assets/f2c92638-08c7-4e34-af61-8be9fcb66fae" />
 
 
 # Tools:
