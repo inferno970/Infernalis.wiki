@@ -21,6 +21,10 @@ Material are items that are used in Infernalis crafting (Forging table and Hellf
 Weapon:   
 * [Iron Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)   
 * [Iron Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)   
+* [Iron Scythe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#scythe)   
+* [Iron Rapier](https://github.com/inferno970/Infernalis/wiki/Forging-Table#rapier)   
+* [Iron Yoyo](https://github.com/inferno970/Infernalis/wiki/Forging-Table#yoyo)   
+* [Iron Dagger](https://github.com/inferno970/Infernalis/wiki/Forging-Table#dagger)   
 * [Fork](https://github.com/inferno970/Infernalis/wiki/Forging-Table#fork)
 
 
@@ -69,9 +73,6 @@ Material:
 <details>
 <summary>USAGE</summary>
 
-Weapon:  
-* [Hellfork](https://github.com/inferno970/Infernalis/wiki/Forging-Table#hellfork)
-
 
 Material:  
 * [Netherite Ingot](https://github.com/inferno970/Infernalis/wiki/Hellforge#netherite-ingot)
@@ -90,6 +91,10 @@ Material:
 Weapon:  
 * [Diamond Sword](https://github.com/inferno970/Infernalis/wiki/Forging-Table#sword)  
 * [Diamond Axe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#axe)  
+* [Diamond Scythe](https://github.com/inferno970/Infernalis/wiki/Forging-Table#scythe)   
+* [Diamond Rapier](https://github.com/inferno970/Infernalis/wiki/Forging-Table#rapier)   
+* [Diamond Yoyo](https://github.com/inferno970/Infernalis/wiki/Forging-Table#yoyo)   
+* [Diamond Dagger](https://github.com/inferno970/Infernalis/wiki/Forging-Table#dagger)   
 * [Trident](https://github.com/inferno970/Infernalis/wiki/Forging-Table#trident)
 
 
