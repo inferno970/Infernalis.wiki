@@ -6,11 +6,6 @@ Infernalis is a datapack dedicated to expanding the vanilla experience. If you l
 - New Weapons and Reworked Vanilla Weapons
 - New Tools
 - New Progression
-- New Bosses (SOON)
-- New Blocks (SOON)
-- New Biomes (SOON)
-- New Structures  (SOON)
-- New Redstone Components (SOON)
 - Removed Herobrine
 
 
